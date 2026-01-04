@@ -1,0 +1,109 @@
+Working Principle of Selenium
+    Selenium works by automating web browsers the same way a real user interacts with them, but through code. It sends commands from your test script to the browser and receives responses about the page behavior.
+Detailed Working Principle
+
+
+1. Test Script Execution
+
+You write code like:
+   driver.findElement(By.id("login")).click();
+
+2. Selenium Sends Command
+   Selenium client sends this command to the browser driver
+   Communication happens via W3C WebDriver protocol over HTTP
+
+3. Browser Driver Translates Command
+   Driver converts the request into browser-specific instructions
+   Example: ChromeDriver → Chrome browser
+
+4. Browser Performs Action
+   Browser clicks the button
+   Loads pages, executes JavaScript, renders UI
+
+5. Response Returned
+   Browser sends execution status back to driver
+   Driver sends result to Selenium
+
+----------------------------------------------------------
+
+Maven
+
+Defines basic project details.
+
+<groupId>com.example</groupId>
+<artifactId>automation</artifactId>
+<version>1.0</version>
+
+
+✔ Uniquely identifies the project
+
+2. Dependency Management
+
+Lists all required libraries.
+
+<dependencies>
+    <dependency>
+        <groupId>org.seleniumhq.selenium</groupId>
+        <artifactId>selenium-java</artifactId>
+        <version>4.17.0</version>
+    </dependency>
+</dependencies>
+
+
+✔ Maven downloads required JARs automatically
+
+3. Build Configuration
+
+Controls how the project is built.
+
+<build>
+    <plugins>
+        <plugin>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>3.11.0</version>
+            <configuration>
+                <source>17</source>
+                <target>17</target>
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
+
+
+✔ Defines Java version and build behavior
+
+4. Plugin Management
+
+Adds extra functionality like testing and reporting.
+
+Surefire → run tests
+
+Compiler → compile code
+
+Jar/WAR → package app
+
+5. Dependency Scope Control
+
+Controls when dependencies are used.
+
+<scope>test</scope>
+
+
+✔ Used only during testing
+
+6. Profile Management
+
+Allows environment-based configuration.
+
+<profiles>
+    <profile>
+        <id>qa</id>
+    </profile>
+</profiles>
+-------------------------------------------------------
+
+
+
+
+
+   
